@@ -9,11 +9,11 @@
         "php": ">=8.2",
         "spryker/price-product-schedule": "^2.14.0",
         "spryker/price-product-schedule-data-import": "^0.1.0",
-        "spryker/price-product-schedule-gui": "^3.2.0"
+        "spryker/price-product-schedule-gui": "^3.5.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202608.x-dev"
+            "dev-master": "202610.x-dev"
         }
     }
 }
